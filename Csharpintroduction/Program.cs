@@ -16,7 +16,7 @@ class Program
     }
     static void Main(string[] args)
     {
-        int y=Add(1,2,3,4,5,6);
+        int y=Add(1,2,3);
         Console.WriteLine(y);
     }
 }
